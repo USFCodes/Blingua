@@ -1,0 +1,249 @@
+/* Blingua · Template 9 (complementa o template.css) */
+.t9-pilha {
+  display: grid;
+  gap: 20px;
+}
+
+.t9-cena {
+  position: relative;
+  overflow: hidden;
+}
+
+.t9-cena-foto {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.t9-cena-foto img {
+  object-fit: cover;
+}
+
+.t9-cena-conteudo {
+  position: relative;
+  display: grid;
+  gap: 16px;
+}
+
+.t9-topo,
+.t9-pratica-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.t9-titulo {
+  margin: 0;
+  color: #163a70;
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.t9-tag {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(249, 115, 22, 0.12);
+  color: #c2410c;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.t9-pessoas {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.t9-pessoa {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 72px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.t9-pessoa strong {
+  color: #334155;
+  font-size: 11.5px;
+}
+
+.t9-pessoa small {
+  color: #ea580c;
+  font-size: 9.5px;
+  font-weight: 800;
+}
+
+.t9-avatar {
+  position: relative;
+  display: grid;
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  place-items: center;
+  border: 2px solid #e2e8f0;
+  border-radius: 50%;
+  background: #eff4fb;
+  color: #163a70;
+  font-family: "Manrope", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.t9-avatar img {
+  object-fit: cover;
+}
+
+.t9-pessoa.ativa .t9-avatar {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.14);
+}
+
+.t9-fala {
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #dbe6f5;
+  background: rgba(248, 251, 255, 0.95);
+}
+
+.t9-orador {
+  color: #163a70;
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.t9-texto-pt {
+  margin: 6px 0 4px;
+  color: #0f172a;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(18px, 2.4vw, 23px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.t9-texto-en {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.t9-ouvir {
+  margin-top: 12px;
+  gap: 7px;
+}
+
+.t9-pratica {
+  display: grid;
+  gap: 14px;
+}
+
+.t9-velocidade {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.t9-velocidade button {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #163a70;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.t9-velocidade input {
+  width: 82px;
+  accent-color: #f97316;
+}
+
+.t9-velocidade strong {
+  min-width: 30px;
+  color: #163a70;
+}
+
+.t9-resposta {
+  min-height: 54px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+}
+
+.t9-resposta p {
+  margin: 0;
+  color: #334155;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.t9-resposta small {
+  display: block;
+  margin-top: 5px;
+  color: #15803d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.t9-acoes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.t9-acoes .qd-botao {
+  gap: 7px;
+}
+
+.t9-exemplo {
+  flex-basis: 100%;
+  margin: 0;
+  color: #526682;
+  font-size: 12.5px;
+}
+
+.t9-erro {
+  margin: 0;
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .t9-pratica-topo {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 440px) {
+  .t9-velocidade {
+    width: 100%;
+  }
+
+  .t9-velocidade label {
+    flex: 1;
+  }
+
+  .t9-velocidade input {
+    flex: 1;
+    width: auto;
+  }
+
+  .t9-acoes > button {
+    flex: 1 1 100%;
+  }
+}

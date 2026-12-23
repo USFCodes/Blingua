@@ -1,0 +1,212 @@
+/* Blingua · Template 3 (complementa o template.css) */
+.t3-pilha {
+  display: grid;
+  gap: 20px;
+}
+
+.t3-topo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.t3-titulo {
+  margin: 0;
+  color: #163a70;
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.t3-status,
+.t3-selo {
+  flex: 0 0 auto;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.t3-status {
+  background: rgba(22, 58, 112, 0.09);
+  color: #163a70;
+}
+
+.t3-selo {
+  background: #eff6ff;
+  color: #163a70;
+}
+
+.t3-passagem,
+.t3-caixa {
+  margin-top: 14px;
+  padding: clamp(16px, 2.5vw, 24px);
+  border-radius: 16px;
+  border: 1px solid #dbe6f5;
+  background: #f8fbff;
+}
+
+.t3-texto {
+  margin: 0;
+  color: #0f172a;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(17px, 2vw, 22px);
+  font-weight: 600;
+  line-height: 1.85;
+}
+
+.t3-palavra {
+  padding: 2px 4px;
+  border-radius: 6px;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.t3-palavra.ativa {
+  background: rgba(249, 115, 22, 0.22);
+  color: #9a3412;
+  font-weight: 800;
+}
+
+.t3-traducao {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px dashed #cbd5e1;
+  color: #526682;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.t3-traducao-curta {
+  margin: 6px 0 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.t3-pergunta {
+  margin: 0;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.t3-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.t3-espera {
+  padding: 18px 20px;
+  border-radius: 18px;
+  border: 1px dashed #cbd5e1;
+  background: rgba(255, 255, 255, 0.85);
+  text-align: center;
+}
+
+.t3-revelar {
+  animation: blFrameEntrar 260ms ease both;
+}
+
+.t3-abas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.t3-aba {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.t3-aba.ativa {
+  border-color: #163a70;
+  background: #163a70;
+  color: #ffffff;
+}
+
+.t3-campo {
+  margin-top: 14px;
+}
+
+.t3-textarea {
+  width: 100%;
+  min-height: 104px;
+  padding: 13px 15px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.55;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.t3-textarea:focus {
+  outline: none;
+  border-color: #163a70;
+  box-shadow: 0 0 0 3px rgba(22, 58, 112, 0.12);
+}
+
+.t3-feedback {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+}
+
+.t3-feedback.certo {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+
+.t3-feedback.rever {
+  border-color: #fed7aa;
+  background: #fff7ed;
+}
+
+.t3-feedback-titulo {
+  margin: 0;
+  color: #0f172a;
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+.t3-feedback-texto {
+  margin: 6px 0 0;
+  color: #334155;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.t3-aviso {
+  margin: 10px 0 0;
+  color: #b91c1c;
+  font-size: 12px;
+}
+
+@media (max-width: 560px) {
+  .t3-topo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .t3-texto {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}

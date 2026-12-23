@@ -1,0 +1,89 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html {
+  height: 100%;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+:root {
+  --blue001: #0b489e;
+  --blue002: #225491;
+  --blue003: #328cc1;
+  --blue004: #1c6ddf;
+
+  --gold001: #f78800;
+  
+  --white001: #fff;
+  --white002: #eef3f9;
+  --grey001: rgba(255, 255, 255, 0.65);
+  --blue008: #141b2d;
+  --blue009: #4e5b73;
+  
+  --border1: rgba(138, 183, 242, 0.232);
+  --nav-h: 76px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+    /* Extensões subtis derivadas da tua paleta */
+  --gold002: #e3c255;
+  --auth-bg: #f3f7fd;
+  --auth-surface-soft: #fbfcfe;
+  --auth-border-soft: rgba(34, 84, 145, 0.14);
+  --auth-success: #288453;
+  --auth-success-bg: #eaf7ef;
+  --auth-danger: #cb2917;
+  --auth-danger-bg: #fff6f4;
+}
+
+

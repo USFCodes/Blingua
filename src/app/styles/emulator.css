@@ -1,0 +1,539 @@
+
+/* EMULATOR */
+/* Estilos isolados para SeletorDispositivo e EmuladorDispositivo */
+.lnm-device-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: var(--bg-void);
+}
+
+.lnm-device-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 9px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink-muted);
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 150ms ease;
+}
+
+.lnm-device-btn:hover {
+  color: var(--ink-main);
+}
+
+.lnm-device-btn.is-active {
+  background: #16a34a;
+  color: var(--text-invert);
+}
+
+.lnm-emulator-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 12px 18px;
+  border-radius: 12px;
+  border: 1px dashed var(--line);
+  background: var(--bg-void);
+  overflow-x: auto;
+}
+
+.lnm-emu-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.lnm-emu-model {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.lnm-emu-zoom-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: var(--bg-panel);
+  color: var(--ink-main);
+  font: inherit;
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lnm-emu-zoom-btn:hover {
+  border-color: var(--accent-orange);
+  color: var(--accent-orange);
+}
+
+/* CORPO BASE DO EMULADOR */
+.lnm-emulator {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-panel);
+  border: 1px solid #14101065;
+  box-shadow:
+    0 16px 34px rgba(15, 23, 42, 0.16),
+    inset 0 0 0 1px var(--line);
+  overflow: hidden;
+  transition: width 220ms ease, height 220ms ease, border-radius 220ms ease;
+}
+
+.lnm-emulator-screen {
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg-panel);
+}
+
+.lnm-emulator-inner {
+  container-name: t1-preview;
+  container-type: inline-size;
+  transform-origin: top left;
+  overflow-y: auto;
+}
+
+/* 1. IPHONE 15 PRO */
+.lnm-emulator.is-mobile {
+  width: 168px;
+  height: 326px;
+  border-radius: 28px;
+  border-width: 4px;
+}
+
+.lnm-hw-btn {
+  position: absolute;
+  width: 3px;
+  background: var(--ink-main);
+  border-radius: 2px;
+}
+
+.lnm-hw-btn.is-mute {
+  left: -6px;
+  top: 44px;
+  height: 12px;
+}
+
+.lnm-hw-btn.is-vol-up {
+  left: -6px;
+  top: 66px;
+  height: 22px;
+}
+
+.lnm-hw-btn.is-vol-down {
+  left: -6px;
+  top: 94px;
+  height: 22px;
+}
+
+.lnm-hw-btn.is-power {
+  right: -6px;
+  top: 76px;
+  height: 32px;
+}
+
+.lnm-ios-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 20px;
+  padding: 0 10px;
+  border-radius: 23px 23px 0 0;
+  background: var(--bg-panel);
+  color: var(--ink-main);
+  font-size: 8px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.lnm-iphone-island {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 46px;
+  height: 11px;
+  padding-right: 4px;
+  border-radius: 999px;
+  background: var(--ink-main);
+}
+
+.lnm-island-lens {
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: #16a34a;
+}
+
+.lnm-ios-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 9px;
+}
+
+.lnm-emulator.is-mobile .lnm-emulator-inner {
+  width: 390px;
+  height: 705px;
+  transform: scale(0.41);
+}
+
+.lnm-iphone-home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 13px;
+  border-radius: 0 0 23px 23px;
+  background: var(--bg-panel);
+  flex-shrink: 0;
+}
+
+.lnm-iphone-home span {
+  width: 52px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--ink-main);
+  opacity: 0.45;
+}
+
+/* 2. SAMSUNG GALAXY TAB S9 */
+.lnm-emulator.is-tablet {
+  width: 310px;
+  height: 218px;
+  border-radius: 16px;
+  border-width: 4px;
+}
+
+.lnm-tab-hw {
+  position: absolute;
+  top: -6px;
+  height: 3px;
+  background: var(--ink-main);
+  border-radius: 2px;
+}
+
+.lnm-tab-hw.is-power {
+  left: 26px;
+  width: 16px;
+}
+
+.lnm-tab-hw.is-vol {
+  left: 48px;
+  width: 28px;
+}
+
+.lnm-tab-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 18px;
+  padding: 0 10px;
+  border-radius: 11px 11px 0 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-void);
+  color: var(--ink-muted);
+  font-size: 8px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.lnm-tab-left,
+.lnm-tab-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lnm-tab-left strong {
+  color: var(--ink-main);
+}
+
+.lnm-tab-camera {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--ink-main);
+  box-shadow: 0 0 0 1.5px var(--accent-orange);
+}
+
+.lnm-emulator.is-tablet .lnm-emulator-inner {
+  width: 785px;
+  height: 495px;
+  transform: scale(0.385);
+}
+
+.lnm-tab-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  height: 15px;
+  border-radius: 0 0 11px 11px;
+  border-top: 1px solid var(--line);
+  background: var(--bg-void);
+  color: var(--ink-muted);
+  font-size: 8.5px;
+  flex-shrink: 0;
+}
+
+/* 3. DESKTOP + TECLADO REAL */
+.lnm-emulator.is-desktop {
+  width: 420px;
+  height: 236px;
+  border-radius: 11px;
+  border-width: 3px;
+}
+
+.lnm-desk-browser {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: 20px;
+  padding: 0 9px;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-void);
+  flex-shrink: 0;
+}
+
+.lnm-desk-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.lnm-desk-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+}
+
+.lnm-desk-dots i.is-close {
+  background: var(--accent-orange);
+}
+
+.lnm-desk-dots i.is-min {
+  background: var(--line);
+}
+
+.lnm-desk-dots i.is-max {
+  background: #16a34a;
+}
+
+.lnm-desk-url {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 10px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  background: var(--bg-panel);
+  color: var(--ink-muted);
+  font-size: 8px;
+  font-weight: 600;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lnm-desk-url svg {
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.lnm-desk-spacer {
+  width: 24px;
+}
+
+.lnm-emulator.is-desktop .lnm-emulator-inner {
+  width: 1120px;
+  height: 580px;
+  transform: scale(0.37);
+}
+
+.lnm-desktop-rig {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -10px;
+}
+
+.lnm-desk-stand {
+  width: 56px;
+  height: 14px;
+  background: var(--line);
+  border-left: 1px solid var(--ink-muted);
+  border-right: 1px solid var(--ink-muted);
+}
+
+.lnm-desktop-deck {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  width: 410px;
+  max-width: 100%;
+  padding: 7px 9px 6px;
+  border-radius: 10px;
+  border: 1.5px solid var(--ink-main);
+  background: var(--bg-panel);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.1);
+}
+
+.lnm-kb-row {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  width: 100%;
+}
+
+.lnm-key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 14px;
+  padding: 0 4px;
+  border-radius: 3px;
+  border: 1px solid var(--line);
+  border-bottom: 2px solid #16a34a;
+  background: var(--bg-void);
+  color: var(--ink-main);
+  font-size: 7px;
+  font-weight: 800;
+}
+
+.lnm-key.is-wide {
+  min-width: 30px;
+}
+
+.lnm-key.is-enter {
+  min-width: 32px;
+  border-bottom-color: var(--accent-orange);
+  color: var(--accent-orange);
+}
+
+.lnm-key.is-space {
+  width: 115px;
+  border-bottom-color: var(--accent-orange);
+  color: var(--accent-orange);
+}
+
+.lnm-trackpad {
+  width: 84px;
+  height: 22px;
+  margin-top: 3px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  background: var(--bg-void);
+}
+
+/* MODO AMPLIADO */
+.lnm-emulator-wrap.is-zoomed .lnm-emulator.is-mobile {
+  width: 242px;
+  height: 472px;
+}
+
+.lnm-emulator-wrap.is-zoomed .lnm-emulator.is-mobile .lnm-emulator-inner {
+  transform: scale(0.6);
+}
+
+.lnm-emulator-wrap.is-zoomed .lnm-emulator.is-tablet {
+  width: 478px;
+  height: 332px;
+}
+
+.lnm-emulator-wrap.is-zoomed .lnm-emulator.is-tablet .lnm-emulator-inner {
+  transform: scale(0.6);
+}
+
+.lnm-emulator-wrap.is-zoomed .lnm-emulator.is-desktop {
+  width: 678px;
+  height: 374px;
+}
+
+.lnm-emulator-wrap.is-zoomed .lnm-emulator.is-desktop .lnm-emulator-inner {
+  transform: scale(0.6);
+}
+
+@media (max-width: 600px) {
+  .lnm-device-btn span {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .lnm-emulator.is-desktop {
+    width: 266px;
+    height: 158px;
+  }
+
+  .lnm-emulator.is-desktop .lnm-emulator-inner {
+    width: 1040px;
+    height: 550px;
+    transform: scale(0.25);
+  }
+
+  .lnm-desktop-deck {
+    width: 266px;
+    padding: 5px;
+  }
+
+  .lnm-key {
+    min-width: 14px;
+    height: 12px;
+    font-size: 6px;
+  }
+
+  .lnm-key.is-wide,
+  .lnm-key.is-enter {
+    min-width: 20px;
+  }
+
+  .lnm-key.is-space {
+    width: 72px;
+  }
+
+  .lnm-emulator.is-tablet {
+    width: 236px;
+    height: 170px;
+  }
+
+  .lnm-emulator.is-tablet .lnm-emulator-inner {
+    width: 760px;
+    height: 455px;
+    transform: scale(0.3);
+  }
+
+  .lnm-emulator.is-mobile {
+    width: 142px;
+    height: 274px;
+  }
+
+  .lnm-emulator.is-mobile .lnm-emulator-inner {
+    width: 390px;
+    height: 705px;
+    transform: scale(0.345);
+  }
+}

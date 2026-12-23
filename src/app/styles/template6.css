@@ -1,0 +1,241 @@
+/* Blingua · Template 6 (complementa o template.css) */
+.t6-grade {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(340px, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.t6-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.t6-titulo {
+  margin: 0;
+  color: #163a70;
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.t6-idioma {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #163a70;
+  font-size: 10.5px;
+  font-weight: 800;
+}
+
+.t6-tag {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(249, 115, 22, 0.12);
+  color: #c2410c;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.t6-lista {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.t6-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 15px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  color: #0f172a;
+  text-align: left;
+  cursor: pointer;
+}
+
+.t6-item.ativa {
+  border-color: #f97316;
+  background: #fffaf5;
+}
+
+.t6-item-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.t6-num {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #163a70;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.t6-item.ativa .t6-num {
+  background: #f97316;
+}
+
+.t6-estado {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #64748b;
+}
+
+.t6-estado.feito {
+  color: #15803d;
+}
+
+.t6-frase-base,
+.t6-prompt {
+  margin: 0;
+  color: #163a70;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.t6-starter {
+  margin: 0;
+  color: #334155;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.t6-dica {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.t6-abas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.t6-aba {
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 11px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.t6-aba.ativa {
+  border-color: #163a70;
+  background: #163a70;
+  color: #ffffff;
+}
+
+.t6-caixa {
+  margin-top: 14px;
+  padding: 15px 16px;
+  border-radius: 14px;
+  border: 1px solid #dbe6f5;
+  background: #f8fbff;
+  display: grid;
+  gap: 6px;
+}
+
+.t6-campo {
+  margin-top: 14px;
+}
+
+.t6-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font: inherit;
+  font-size: 14.5px;
+  box-sizing: border-box;
+}
+
+.t6-input:focus {
+  outline: none;
+  border-color: #163a70;
+  box-shadow: 0 0 0 3px rgba(22, 58, 112, 0.12);
+}
+
+.t6-fala {
+  margin-top: 14px;
+  padding: 14px 15px;
+  border-radius: 14px;
+  border: 1px dashed #cbd5e1;
+  background: #f8fafc;
+  display: grid;
+  gap: 10px;
+}
+
+.t6-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.t6-feedback {
+  margin-top: 14px;
+  padding: 13px 15px;
+  border-radius: 14px;
+  border: 1px solid #cbd5e1;
+}
+
+.t6-feedback.certo {
+  border-color: #86efac;
+  background: #f0fdf4;
+}
+
+.t6-feedback.rever {
+  border-color: #fed7aa;
+  background: #fff7ed;
+}
+
+.t6-feedback-titulo {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.t6-feedback-texto {
+  margin: 5px 0 0;
+  color: #334155;
+  font-size: 12.5px;
+}
+
+.t6-erro {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 12px;
+}
+
+@media (max-width: 960px) {
+  .t6-grade {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 390px) {
+  .t6-abas {
+    grid-template-columns: 1fr;
+  }
+}
