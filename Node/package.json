@@ -1,0 +1,47 @@
+{
+  "name": "blingua",
+  "version": "1.0.0",
+  "description": "A language platform for learning portuguese, english, yoruba, criolu and many demanded languages arond the globe",
+  "keywords": [
+    "portuguese",
+    "language",
+    "lingua",
+    "inglesa",
+    "yoruba",
+    "creolu",
+    "bissau",
+    "kriolu",
+    "cape-verde"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "BLingua"
+  },
+  "license": "ISC",
+  "author": "Y2Code",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "npm start",
+    "dev": "nodemon server"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1192.0",
+    "argon2": "^0.45.3",
+    "connect-pg-simple": "^10.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.19.0",
+    "google-auth-library": "^11.4.1",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.6"
+  }
+}
